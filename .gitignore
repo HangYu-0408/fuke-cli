@@ -1,0 +1,53 @@
+# 仅供本地开发的迁移资料和工作区说明
+/开发资料/
+/交接资料/
+/归档/
+/文件校验.json
+/AGENTS.md
+
+# 本地登录与配置
+.fuke/
+.env
+.env.*
+!.env.example
+.npmrc
+.pypirc
+credentials*.json
+cookies*.json
+session*.json
+*.local.json
+*.pem
+!src/fuke/assets/log-proxy-ca.pem
+*.key
+*.har
+
+# 导出、报告及运行记录
+.fuke-export-runs/
+.fuke-delete-previews/
+.fuke-delete-runs/
+/snapshots/
+/exports/
+/outputs/
+/report-example/
+
+# Python、Node.js 构建和测试缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+node_modules/
+.npm/
+*.tgz
+*.whl
+build/
+dist/
+.DS_Store
+Thumbs.db

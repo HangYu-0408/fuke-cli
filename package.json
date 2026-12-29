@@ -1,0 +1,23 @@
+{
+  "name": "fuke-cli",
+  "version": "1.0.0",
+  "description": "福客 CLI 和配套 Agent 技能，用于配置、维护和验证福客店铺",
+  "bin": {
+    "fuke": "bin/fuke.cjs"
+  },
+  "files": [
+    "bin/*.cjs",
+    "src/fuke/**/*.py",
+    "src/fuke/assets/",
+    "skills/fuke/",
+    "docs/",
+    "!docs/coverage.md"
+  ],
+  "scripts": {
+    "postinstall": "node bin/fuke.cjs setup",
+    "test": "node tests/install.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

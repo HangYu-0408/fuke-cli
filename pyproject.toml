@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fuke"
+dynamic = ["version"]
+description = "福客店铺和知识库配置工具"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+fuke = "fuke.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "fuke.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["fuke*"]
+
+[tool.setuptools.package-data]
+fuke = ["assets/*.xlsx", "assets/log-proxy-ca.pem"]

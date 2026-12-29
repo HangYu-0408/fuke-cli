@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "config": {"shop_id": 101, "shop_name": "示例纸品店", "platform": "pdd"},
+  "collected_repositories": ["qa", "custom"],
+  "catalog_meta": {"is_v2": true},
+  "scenes": [{
+    "id": 1, "title": "商品材质",
+    "biz_kb_qa_conditions": [{
+      "id": 11, "shop_id": 101, "merchant_relation_type": 1, "relation_ids": [1],
+      "order_relation_type_list": [1], "sub_order_type_list": [15,2,1],
+      "csr_relation_type": 1, "auto_send_type": [1], "timeliness_type": 0,
+      "biz_kb_qa_content_v2s": [
+        {"id": 111, "content": "【封面材质】封面用的是牛皮纸。", "knowledge_type": 1},
+        {"id": 112, "content": "【推荐纸张】{自定义Agent}@纸张推荐", "knowledge_type": 3}
+      ],
+      "biz_kb_qa_contents": []
+    }]
+  }],
+  "custom_catalog_meta": {"is_v2": false},
+  "custom_scenes": [{
+    "id": 2, "title": "定制+印字;刻字", "question": "可以印字吗;怎么定制",
+    "biz_kb_qa_conditions": [{
+      "id": 21, "shop_id": 101, "merchant_relation_type": 0,
+      "order_relation_type_list": [], "sub_order_type_list": [],
+      "csr_relation_type": 1, "auto_send_type": [1], "timeliness_type": 0,
+      "biz_kb_qa_contents": [
+        {"id": 211, "content": "【印字位置】封面右下角可以印字。", "knowledge_type": 1},
+        {"id": 212, "content": "【定制方案】{自定义Agent}@定制助手", "knowledge_type": 3}
+      ],
+      "biz_kb_qa_content_v2s": []
+    }]
+  }],
+  "products": [{"id": 1, "shop_id": 101, "c_id": "100000000000000001"}],
+  "categories": [], "csr_users": [], "csr_types": []
+}
